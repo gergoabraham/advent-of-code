@@ -4,10 +4,10 @@ import clipboard from 'clipboardy';
 
 const prompt = promptSetup();
 
-const EVENT = '2025';
+const EVENT = '2026';
 
 const doStuff = async () => {
-  console.log(`\n🎄🎄🎄 Advent of Code generator - 2025 🎄🎄🎄\n`);
+  console.log(`\n🎄🎄🎄 Advent of Code generator - ${EVENT} 🎄🎄🎄\n`);
 
   const defaultDay = new Date().getDate().toString();
   const day = prompt(`🗓  Which day is it for? (${defaultDay}) `, defaultDay);
@@ -24,6 +24,8 @@ const doStuff = async () => {
   checkForExistingFiles(fileNames);
 
   console.log(
+
+
     '\n📋 Copy the following to the clipboard and then press [Enter]:'
   );
   prompt('👉 Example input...');

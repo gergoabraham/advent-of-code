@@ -1,4 +1,4 @@
-const EVENT = '2025';
+const EVENT = '2026';
 
 const solve = async () => {
   const problem = process.argv[2];
