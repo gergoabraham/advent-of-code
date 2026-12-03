@@ -1,19 +1,19 @@
-import solver from "./2i";
+import solver from "./2i.js";
 
 describe("2i", () => {
   it("obbvb", () => {
     solver("obbvb").should.equal(16);
   });
 
-    it("roygbv", () => {
+  it("roygbv", () => {
     solver("roygbv").should.equal(11);
   });
 
-    it("vbgyor", () => {
+  it("vbgyor", () => {
     solver("vbgyor").should.equal(30);
   });
 
-    it("vvvvvv", () => {
+  it("vvvvvv", () => {
     solver("vvvvvv").should.equal(35);
   });
 });

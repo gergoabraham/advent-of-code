@@ -1,4 +1,4 @@
-import solver from "./2ii";
+import solver from "./2ii.js";
 
 describe("2ii", () => {
   it("rybryb", () => {

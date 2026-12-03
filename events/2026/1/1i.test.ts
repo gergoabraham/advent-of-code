@@ -1,4 +1,4 @@
-import solver from "./1i";
+import solver from "./1i.js";
 
 const input = `57
 57
