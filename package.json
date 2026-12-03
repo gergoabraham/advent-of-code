@@ -7,19 +7,19 @@
   "devDependencies": {
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^24.10.1",
+    "@types/node": "^26.6.11",
     "@types/prompt-sync": "^4.2.3",
     "chai": "^6.2.1",
     "clipboardy": "^5.0.1",
-    "eslint": "^9.39.1",
-    "mocha": "^11.7.5",
+    "eslint": "^10.16.0",
+    "mocha": "^12.0.3",
     "prettier": "^3.7.3",
     "prompt-sync": "^4.2.0",
     "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "scripts": {
-    "testday": "tsx --stack-size=8000 node_modules/mocha/bin/_mocha --grep",
+    "testday": "mocha --stack-size=8000 --grep",
     "solve": "tsx --stack-size=8000 scripts/solve.ts",
     "generate": "tsx scripts/generate.ts"
   },
@@ -28,6 +28,7 @@
       "ts"
     ],
     "spec": "events/2026/**/*.?s",
+    "node-option": ["import=tsx"],
     "require": "setupTests.js",
     "watch": true,
     "timeout": 10000
