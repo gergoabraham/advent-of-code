@@ -1,0 +1,14 @@
+import solver from "./4i.js";
+
+describe("4i", () => {
+  it("first", () => {
+    const input = `rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???`;
+
+    solver(input).should.equal(16);
+  });
+});
