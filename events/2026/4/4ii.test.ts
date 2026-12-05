@@ -1,6 +1,6 @@
 import solver from "./4ii.js";
 
-describe.only("4ii", () => {
+describe("4ii", () => {
   it("first", () => {
     const input = `rro??
 ?g
